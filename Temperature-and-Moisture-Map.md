@@ -1,0 +1,3 @@
+Both these maps are originally generated from noise. The river maps are then generated. Finally, rays go along the x and y directions from either side and deposit either moisture or coldness based off of how many pixels of water they hit along the way. This is meant to simulate prevailing winds and the effects of the rivers on the local climates. 
+
+Furthermore, this explains why certain areas do not have rivers. The current river generation doesn't allow for endorheic lakes to form, this justifies it by making areas without rivers incredibly dry.
